@@ -1,4 +1,3 @@
-REEMPLAZAR
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,262 +6,110 @@ REEMPLAZAR
   <title>Andres Felipe Cañas Viloria</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-  <style>
-    :root {
-      --green-dark: #1a5c3a;
-      --green-mid: #1e6b44;
-    }
-
-    body {
-      background: linear-gradient(135deg, #0f3d26 0%, #1a5c3a 50%, #0f3d26 100%);
-      min-height: 100vh;
-    }
-
-    /* ── Header ── */
-    .card-header-custom {
-      background-color: var(--green-dark);
-    }
-
-    .qr-box {
-      width: 60px;
-      height: 60px;
-      background: #fff;
-      border-radius: 6px;
-      padding: 3px;
-      overflow: hidden;
-    }
-    .qr-box img { width: 100%; height: 100%; object-fit: contain; }
-
-    .logo-box {
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
-      overflow: hidden;
-      background: #000;
-    }
-    .logo-box img { width: 100%; height: 100%; object-fit: cover; }
-
-    /* ── Photo ── */
-    .photo-wrap {
-      height: clamp(180px, 35vw, 280px);
-      overflow: hidden;
-      background: #ccc;
-    }
-    .photo-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top center;
-    }
-
-    /* ── Name ── */
-    .name-banner {
-      background-color: var(--green-dark);
-      color: #fff;
-      font-weight: 700;
-      letter-spacing: 0.3px;
-    }
-
-    /* ── Social icons ── */
-    .social-link {
-      text-decoration: none;
-      color: #333;
-      flex: 1;
-    }
-    .social-link .icon-box {
-      width: 100%;
-      aspect-ratio: 1;
-      max-width: 64px;
-      border: 2px solid #bbb;
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: clamp(1.4rem, 4vw, 1.8rem);
-      transition: background .2s, color .2s, border-color .2s;
-      margin: 0 auto;
-    }
-    .social-link:hover .icon-box {
-      background: var(--green-dark);
-      color: #fff;
-      border-color: var(--green-dark);
-    }
-    .social-label {
-      font-size: clamp(0.7rem, 2.5vw, 0.85rem);
-      font-weight: 500;
-      color: #333;
-    }
-
-    /* ── Projects ── */
-    .projects-bg { background-color: var(--green-dark); }
-
-    .project-card {
-      background-color: var(--green-mid);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-
-    .project-num {
-      width: 34px;
-      height: 34px;
-      min-width: 34px;
-      border-radius: 50%;
-      background: var(--green-dark);
-      border: 2px solid #fff;
-      color: #fff;
-      font-weight: 700;
-      font-size: 0.9rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .btn-project {
-      border: 1.5px solid #fff;
-      color: #fff;
-      border-radius: 6px;
-      font-size: clamp(0.75rem, 2.5vw, 0.85rem);
-      transition: background .2s, color .2s;
-      background: transparent;
-    }
-    .btn-project:hover {
-      background: #fff;
-      color: var(--green-dark);
-    }
-
-    /* ── Footer ── */
-    .footer-custom {
-      background: var(--green-dark);
-      color: rgba(255,255,255,0.45);
-      font-size: 0.72rem;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="py-0 py-md-4 py-lg-5">
+<body class="d-flex align-items-start justify-content-center py-0 py-sm-4 py-lg-5">
 
-  <div class="container-fluid container-sm px-0 px-sm-3">
-    <div class="row justify-content-center">
-      <div class="col-12 col-sm-10 col-md-8 col-lg-6 col-xl-5 col-xxl-4">
+  <div class="w-100" style="max-width:460px;">
+    <div class="ecard">
 
-        <div class="shadow-lg rounded-0 rounded-sm-3 overflow-hidden">
+      <!-- Header -->
+      <div class="ecard-header">
+        <div class="qr-box"><img src="img/qr.png" alt="QR Code" /></div>
+        <div class="logo-box"><img src="img/logo.webp" alt="Logo" /></div>
+      </div>
 
-          <!-- ── Header ── -->
-          <div class="card-header-custom d-flex justify-content-between align-items-center px-3 py-2">
-            <div class="qr-box">
-              <img src="qr.png" alt="QR Code" />
-            </div>
-            <div class="logo-box">
-              <img src="logo.webp" alt="Logo" />
-            </div>
+      <!-- Foto -->
+      <div class="ecard-photo">
+        <img src="img/foto.webp" alt="Andres Felipe Cañas Viloria" />
+      </div>
+
+      <!-- Nombre -->
+      <div class="ecard-name">Andres Felipe Cañas Viloria</div>
+
+      <!-- Redes sociales -->
+      <div class="ecard-social">
+        <a class="social-link" href="https://github.com/andrescaas0308" target="_blank" rel="noopener">
+          <div class="icon-box"><i class="bi bi-github"></i></div>
+          <span class="social-label">Github</span>
+        </a>
+        <a class="social-link" href="https://www.linkedin.com/in/andres-ca%C3%B1as-4b13023b0/" target="_blank" rel="noopener">
+          <div class="icon-box"><i class="bi bi-linkedin"></i></div>
+          <span class="social-label">LinkedIn</span>
+        </a>
+        <a class="social-link" href="mailto:andrescaas.0308@gmail.com">
+          <div class="icon-box"><i class="bi bi-envelope"></i></div>
+          <span class="social-label">Email</span>
+        </a>
+      </div>
+
+      <!-- Proyectos -->
+      <div class="ecard-projects">
+
+        <div class="project-row">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <div class="project-num">1</div>
+            <span class="project-title">CertiObra</span>
           </div>
-
-          <!-- ── Photo ── -->
-          <div class="photo-wrap">
-            <img src="foto.webp" alt="Andres Felipe Cañas Viloria" />
+          <div class="d-flex gap-2">
+            <a class="btn-proj" href="https://github.com/noriantbcsa/ConstruIA" target="_blank" rel="noopener">Github</a>
+            <a class="btn-proj" href="https://construia.onrender.com/" target="_blank" rel="noopener">Sitio WEB</a>
           </div>
+        </div>
 
-          <!-- ── Name ── -->
-          <div class="name-banner text-center px-3 py-2 fs-5">
-            Andres Felipe Cañas Viloria
+        <div class="project-row">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <div class="project-num">2</div>
+            <span class="project-title">Perfil profesional</span>
           </div>
-
-          <!-- ── Social ── -->
-          <div class="bg-white border-bottom border-3 px-2 py-3" style="border-color: var(--green-dark) !important;">
-            <div class="d-flex justify-content-around align-items-center gap-1">
-
-              <a class="social-link text-center" href="https://github.com/andrescaas0308" target="_blank" rel="noopener">
-                <div class="icon-box"><i class="bi bi-github"></i></div>
-                <div class="social-label mt-1">Github</div>
-              </a>
-
-              <a class="social-link text-center" href="https://www.linkedin.com/in/andres-ca%C3%B1as-4b13023b0/" target="_blank" rel="noopener">
-                <div class="icon-box"><i class="bi bi-linkedin"></i></div>
-                <div class="social-label mt-1">LinkedIn</div>
-              </a>
-
-              <a class="social-link text-center" href="mailto:andrescaas.0308@gmail.com">
-                <div class="icon-box"><i class="bi bi-envelope"></i></div>
-                <div class="social-label mt-1">Email</div>
-              </a>
-
-            </div>
+          <div class="d-flex gap-2">
+            <a class="btn-proj" href="https://github.com/andrescaas0308/perfil-profesional" target="_blank" rel="noopener">Github</a>
+            <a class="btn-proj" href="https://andrescaas0308.github.io/perfil-profesional/" target="_blank" rel="noopener">Sitio WEB</a>
           </div>
+        </div>
 
-          <!-- ── Projects ── -->
-          <div class="projects-bg px-2 px-sm-3 pt-2 pb-3">
-
-            <!-- Project 1 -->
-            <div class="project-card mb-2 p-2 p-sm-3">
-              <div class="d-flex align-items-center gap-2 mb-2">
-                <div class="project-num">1</div>
-                <span class="text-white fw-semibold">CertiObra</span>
-              </div>
-              <div class="d-flex gap-2">
-                <a href="https://github.com/noriantbcsa/ConstruIA" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Github</a>
-                <a href="https://construia.onrender.com/" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Sitio WEB</a>
-              </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card mb-2 p-2 p-sm-3">
-              <div class="d-flex align-items-center gap-2 mb-2">
-                <div class="project-num">2</div>
-                <span class="text-white fw-semibold">Perfil profesional</span>
-              </div>
-              <div class="d-flex gap-2">
-                <a href="https://github.com/andrescaas0308/perfil-profesional" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Github</a>
-                <a href="https://andrescaas0308.github.io/perfil-profesional/" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Sitio WEB</a>
-              </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card mb-2 p-2 p-sm-3">
-              <div class="d-flex align-items-center gap-2 mb-2">
-                <div class="project-num">3</div>
-                <span class="text-white fw-semibold">Bootstrap</span>
-              </div>
-              <div class="d-flex gap-2">
-                <a href="https://github.com/andrescaas0308/Boostrap" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Github</a>
-                <a href="https://andrescaas0308.github.io/Boostrap/" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Sitio WEB</a>
-              </div>
-            </div>
-
-            <!-- Project 4 -->
-            <div class="project-card mb-2 p-2 p-sm-3">
-              <div class="d-flex align-items-center gap-2 mb-2">
-                <div class="project-num">4</div>
-                <span class="text-white fw-semibold">Bootstrap_CSS</span>
-              </div>
-              <div class="d-flex gap-2">
-                <a href="https://github.com/andrescaas0308/bootstrap_css" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Github</a>
-                <a href="https://andrescaas0308.github.io/bootstrap_css/" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Sitio WEB</a>
-              </div>
-            </div>
-
-            <!-- Project 5 -->
-            <div class="project-card p-2 p-sm-3">
-              <div class="d-flex align-items-center gap-2 mb-2">
-                <div class="project-num">5</div>
-                <span class="text-white fw-semibold">Responsive 2</span>
-              </div>
-              <div class="d-flex gap-2">
-                <a href="https://github.com/andrescaas0308/Responsive-2" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Github</a>
-                <a href="https://andrescaas0308.github.io/Responsive-2/" target="_blank" rel="noopener" class="btn-project btn flex-fill py-1">Sitio WEB</a>
-              </div>
-            </div>
-
+        <div class="project-row">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <div class="project-num">3</div>
+            <span class="project-title">Bootstrap</span>
           </div>
-
-          <!-- ── Footer ── -->
-          <div class="footer-custom text-center py-2">
-            © 2026 Andres Felipe Cañas Viloria
+          <div class="d-flex gap-2">
+            <a class="btn-proj" href="https://github.com/andrescaas0308/Boostrap" target="_blank" rel="noopener">Github</a>
+            <a class="btn-proj" href="https://andrescaas0308.github.io/Boostrap/" target="_blank" rel="noopener">Sitio WEB</a>
           </div>
+        </div>
 
-        </div><!-- /card -->
-      </div><!-- /col -->
-    </div><!-- /row -->
-  </div><!-- /container -->
+        <div class="project-row">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <div class="project-num">4</div>
+            <span class="project-title">Bootstrap_CSS</span>
+          </div>
+          <div class="d-flex gap-2">
+            <a class="btn-proj" href="https://github.com/andrescaas0308/bootstrap_css" target="_blank" rel="noopener">Github</a>
+            <a class="btn-proj" href="https://andrescaas0308.github.io/bootstrap_css/" target="_blank" rel="noopener">Sitio WEB</a>
+          </div>
+        </div>
+
+        <div class="project-row">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <div class="project-num">5</div>
+            <span class="project-title">Responsive 2</span>
+          </div>
+          <div class="d-flex gap-2">
+            <a class="btn-proj" href="https://github.com/andrescaas0308/Responsive-2" target="_blank" rel="noopener">Github</a>
+            <a class="btn-proj" href="https://andrescaas0308.github.io/Responsive-2/" target="_blank" rel="noopener">Sitio WEB</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer -->
+      <div class="ecard-footer">© 2026 Andres Felipe Cañas Viloria</div>
+
+    </div>
+  </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
