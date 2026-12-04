@@ -1,0 +1,186 @@
+:root {
+  --verde: #1a5c3a;
+  --verde-mid: #1e6b44;
+}
+
+body {
+  background: linear-gradient(160deg, #0f3d26, #1a5c3a 60%, #0f3d26);
+  min-height: 100vh;
+}
+
+/* ── Tarjeta ── */
+.ecard {
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+@media (min-width: 576px) {
+  .ecard { border-radius: 14px; }
+}
+
+/* ── Header QR / Logo ── */
+.ecard-header {
+  background-color: var(--verde);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+}
+
+.qr-box {
+  width: 58px;
+  height: 58px;
+  background: #fff;
+  border-radius: 6px;
+  padding: 3px;
+}
+.qr-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.logo-box {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #000;
+}
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Foto ── */
+.ecard-photo {
+  height: 300px;
+  overflow: hidden;
+  background: #d0d0d0;
+}
+@media (min-width: 576px) { .ecard-photo { height: 340px; } }
+@media (min-width: 768px) { .ecard-photo { height: 380px; } }
+
+.ecard-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+/* ── Nombre ── */
+.ecard-name {
+  background-color: var(--verde);
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+  padding: 10px 12px;
+  font-size: clamp(1rem, 4vw, 1.2rem);
+}
+
+/* ── Redes sociales ── */
+.ecard-social {
+  background: #fff;
+  border-bottom: 3px solid var(--verde);
+  display: flex;
+  justify-content: space-around;
+  padding: 14px 8px;
+}
+
+.social-link {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #222;
+}
+
+.social-link .icon-box {
+  width: 56px;
+  height: 56px;
+  border: 2px solid #bbb;
+  border-radius: 12px;
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.social-link:hover .icon-box {
+  background: var(--verde);
+  color: #fff;
+  border-color: var(--verde);
+}
+
+.social-label {
+  font-size: clamp(0.68rem, 2.5vw, 0.82rem);
+  font-weight: 500;
+}
+
+/* ── Proyectos ── */
+.ecard-projects {
+  background: var(--verde);
+  padding: 10px 10px 16px;
+}
+
+.project-row {
+  background: var(--verde-mid);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+}
+.project-row:last-child { margin-bottom: 0; }
+
+.project-num {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border-radius: 50%;
+  background: var(--verde);
+  border: 2px solid #fff;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.88rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-title {
+  color: #fff;
+  font-weight: 600;
+  font-size: clamp(0.88rem, 3vw, 1rem);
+}
+
+.btn-proj {
+  flex: 1;
+  border: 1.5px solid #fff;
+  background: transparent;
+  color: #fff;
+  border-radius: 6px;
+  padding: 4px 0;
+  font-size: clamp(0.72rem, 2.5vw, 0.84rem);
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-proj:hover {
+  background: #fff;
+  color: var(--verde);
+}
+
+/* ── Footer ── */
+.ecard-footer {
+  background: var(--verde);
+  color: rgba(255, 255, 255, 0.45);
+  text-align: center;
+  font-size: 0.7rem;
+  padding: 7px;
+}
